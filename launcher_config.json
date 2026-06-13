@@ -1,0 +1,48 @@
+{
+  "project_name": "CRYSTAL BONUS",
+  "logo_url": "https://i.postimg.cc/KzMZZ8dS/logo.png",
+  "background_url": "",
+
+  "urls": {
+    "cdn": "https://6942f009858f5.xvest5.ru/brilliant-cdn/",
+    "donate": "https://vk.ru/prmcv1",
+    "forum": "none",
+    "support": "https://vk.ru/prmcv1",
+    "telegram": "none",
+    "vk": "https://vk.ru/crystalbonus_cm",
+    "discord": "none",
+    "privacy": "none"
+  },
+
+  "servers": [
+    {
+      "name": "MOSCOW #1",
+      "ip": "80.242.59.112",
+      "port": 5781,
+      "x4": true,
+      "online": 0,
+      "maxonline": 1000
+    }
+  ],
+
+  "news": [
+    {
+      "title": "МЫ ОТКРЫЛИСЬ!",
+      "image": "https://i.postimg.cc/xChB1GLB/logo.png",
+      "text": "Добро пожаловать на CRYSTAL BONUS!",
+      "date": "2026-06-05"
+    }
+  ],
+
+  "cache": {
+    "enabled": true,
+    "api_url": "https://6942f009858f5.xvest5.ru/brilliant-cdn/api.json",
+    "files_url": "https://6942f009858f5.xvest5.ru/brilliant-cdn/files"
+  },
+
+  "version": {
+    "code": 612622272,
+    "name": "1.0.0",
+    "apk_url": ""
+  }
+}
